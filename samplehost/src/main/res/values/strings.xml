@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Device Risk Checker</string>
+    <string name="subtitle">Security SDK Sample</string>
+    <string name="scan_device">Scan device</string>
+    <string name="scanning">Scanning device…</string>
+    <string name="view_json">View JSON</string>
+    <string name="copy_json">Copy</string>
+    <string name="json_copied">Report JSON copied to clipboard</string>
+    <string name="findings_title">Findings</string>
+    <string name="findings_empty_initial">Tap Scan device to inspect security settings and apps.</string>
+    <string name="findings_empty_clean">All checks passed — no risks detected.</string>
+    <string name="permission_search_title">Find apps by permission</string>
+    <string name="permission_input_hint">e.g. Camera, SMS, Camra</string>
+    <string name="permission_input_helper">Separate friendly names or full android.permission.* names with commas</string>
+    <string name="search">Search</string>
+    <string name="searching">Searching apps…</string>
+    <string name="empty_search_message">Please enter at least one permission name (for example: Camera, SMS).</string>
+    <string name="no_matching_apps">No visible apps request those permissions.</string>
+    <string name="open_settings_failed">Could not open App info for %1$s</string>
+    <string name="system_tag">System</string>
+    <string name="not_recognised">Not recognised: %1$s</string>
+</resources>
